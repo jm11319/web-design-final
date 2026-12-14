@@ -25,12 +25,12 @@ The design is deliberately minimal and editorial: a warm paper background, a ser
 ## Getting Started
 
 ### View the site locally
-1. Keep the `portfolio` folder inside the same `websites` folder as my other homework (`hw1`, `css`, `interest`, `cause`, `jquery`). The "Visit site" links on the Coursework page use relative paths such as `../interest/index.html`.
+1. Keep the `final` folder inside the same `websites` folder as my other homework (`hw1`, `css`, `interest`, `cause`, `jquery`). The "Visit site" links on the Coursework page use relative paths such as `../interest/index.html`.
 2. Open `index.html` in any browser. No build step or installs are needed. Fonts and jQuery load from the web, so an internet connection is needed for the full look and the interactions.
 
 ### Publish to i6
 1. Open FileZilla and connect to i6.
-2. Upload the whole `portfolio` folder into `public_html`, next to my other project folders. Folder names on i6 must match the paths in the "Visit site" links.
+2. Upload the whole `final` folder into `public_html`, next to my other project folders. Folder names on i6 must match the paths in the "Visit site" links.
 3. Visit the live site link above and click through both pages and every link.
 
 ### Full feature list
@@ -71,7 +71,7 @@ See [FEATURES.md](FEATURES.md) for how each component works.
 ## Folder Structure
 
 ```
-portfolio/
+final/
 ├── index.html        About page: intro, background, education, experience
 ├── coursework.html   Coursework page: filters, six projects, lightbox
 ├── style.css         All styles for both pages, media queries at the bottom
