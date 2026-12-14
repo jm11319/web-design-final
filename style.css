@@ -1,0 +1,488 @@
+/* https://coolors.co/f5f2ec-1f1d1a-5e5a53-d8d2c7-4a2c6e */
+/* Paper #f5f2ec / Ink #1f1d1a / Graphite #5e5a53 / Stone #d8d2c7 / Violet #4a2c6e */
+
+/* IMPORTING FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Instrument+Sans:wght@400;500&display=swap');
+
+
+/* BASE STYLES */
+body{
+    margin : 0px;
+    padding : 0px;
+    font-family : "Instrument Sans", sans-serif;
+    font-size : 17px;
+    line-height : 1.6;
+    color : #1f1d1a;
+    background-color : #f5f2ec;
+}
+
+h1, h2, h3, h4{
+    margin : 0px;
+    font-family : "Fraunces", serif;
+    font-weight : 300;
+}
+
+p{
+    margin : 0px 0px 16px 0px;
+}
+
+img{
+    display : block;
+    width : 100%;
+    box-sizing : border-box;
+}
+
+a{
+    color : #4a2c6e;
+    text-decoration : none;
+}
+
+a:hover{
+    color : #1f1d1a;
+}
+
+
+/* PAGE CONTAINER */
+.container{
+    max-width : 1120px;
+    margin : 0px auto;
+    padding : 0px 48px;
+}
+
+
+/* HEADER + NAV */
+header{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    padding : 40px 0px;
+    border-bottom : 1px solid #d8d2c7;
+}
+
+.logo{
+    font-family : "Fraunces", serif;
+    font-size : 24px;
+    color : #1f1d1a;
+}
+
+nav{
+    display : flex;
+    gap : 32px;
+}
+
+nav a{
+    padding-bottom : 4px;
+    font-size : 14px;
+    letter-spacing : 0.08em;
+    color : #5e5a53;
+}
+
+nav a:hover{
+    color : #1f1d1a;
+}
+
+nav a.current{
+    color : #1f1d1a;
+    border-bottom : 1px solid #1f1d1a;
+}
+
+
+/* SMALL LABELS */
+.eyebrow, .label, .tag{
+    font-family : "Instrument Sans", sans-serif;
+    font-size : 13px;
+    font-weight : 400;
+    letter-spacing : 0.12em;
+    color : #5e5a53;
+}
+
+.eyebrow{
+    margin-bottom : 24px;
+    color : #4a2c6e;
+}
+
+.label span{
+    margin-right : 8px;
+    color : #4a2c6e;
+}
+
+
+/* INTRO */
+.intro{
+    padding : 120px 0px 96px 0px;
+}
+
+.intro h1{
+    max-width : 900px;
+    margin-bottom : 40px;
+    font-size : 76px;
+    line-height : 1.05;
+}
+
+.intro p{
+    max-width : 560px;
+    color : #5e5a53;
+}
+
+
+/* ABOUT SECTIONS */
+.row{
+    display : grid;
+    grid-template-columns : 1fr 3fr;
+    gap : 48px;
+    padding : 48px 0px;
+    border-top : 1px solid #d8d2c7;
+}
+
+.content{
+    max-width : 720px;
+}
+
+.entry{
+    display : flex;
+    justify-content : space-between;
+    gap : 24px;
+}
+
+.entry h3{
+    font-size : 28px;
+    font-weight : 400;
+}
+
+.entry p{
+    margin : 4px 0px 0px 0px;
+    color : #5e5a53;
+}
+
+.entry .date{
+    margin-top : 8px;
+    font-size : 14px;
+}
+
+.content h4{
+    margin : 32px 0px 12px 0px;
+}
+
+.courses{
+    margin : 0px;
+    padding : 0px;
+    list-style : none;
+    border-top : 1px solid #d8d2c7;
+}
+
+.courses li{
+    padding : 14px 0px;
+    border-bottom : 1px solid #d8d2c7;
+}
+
+
+/* CALL TO ACTION */
+.cta{
+    display : flex;
+    justify-content : space-between;
+    align-items : flex-end;
+    gap : 24px;
+    padding : 72px 0px;
+    border-top : 1px solid #d8d2c7;
+}
+
+.statement{
+    max-width : 620px;
+    margin : 0px;
+    font-family : "Fraunces", serif;
+    font-size : 44px;
+    font-weight : 300;
+    line-height : 1.15;
+}
+
+.button{
+    flex-shrink : 0;
+    padding : 14px 28px;
+    border : 1px solid #1f1d1a;
+    font-size : 14px;
+    letter-spacing : 0.08em;
+    color : #1f1d1a;
+}
+
+.button:hover{
+    background-color : #1f1d1a;
+    color : #f5f2ec;
+}
+
+
+/* COURSEWORK PROJECTS */
+.projects{
+    margin-bottom : 72px;
+    border-top : 1px solid #1f1d1a;
+}
+
+.project{
+    display : grid;
+    grid-template-columns : 40px 280px 1fr;
+    gap : 40px;
+    padding : 40px 0px;
+    border-bottom : 1px solid #d8d2c7;
+}
+
+.number{
+    font-family : "Fraunces", serif;
+    font-size : 20px;
+    color : #4a2c6e;
+}
+
+.project img{
+    height : 175px;
+    object-fit : cover;
+    object-position : top;
+    border : 1px solid #d8d2c7;
+}
+
+.project h2{
+    margin-bottom : 12px;
+    font-size : 30px;
+    font-weight : 400;
+    line-height : 1.2;
+}
+
+.project-text p{
+    max-width : 520px;
+    color : #5e5a53;
+}
+
+.project-text .tag{
+    margin-bottom : 8px;
+}
+
+.project-text .skills{
+    font-size : 14px;
+    color : #1f1d1a;
+}
+
+.project-text a{
+    padding-bottom : 2px;
+    border-bottom : 1px solid #4a2c6e;
+    font-size : 14px;
+    letter-spacing : 0.08em;
+}
+
+
+/* FILTER BUTTONS */
+.filters{
+    display : flex;
+    flex-wrap : wrap;
+    gap : 8px 32px;
+    margin-bottom : 24px;
+}
+
+.filters button{
+    padding : 12px 0px 4px 0px;
+    border : none;
+    border-bottom : 1px solid #f5f2ec;
+    background : none;
+    font-family : "Instrument Sans", sans-serif;
+    font-size : 13px;
+    letter-spacing : 0.12em;
+    color : #5e5a53;
+    cursor : pointer;
+}
+
+.filters button:hover{
+    color : #1f1d1a;
+}
+
+.filters button.active{
+    color : #1f1d1a;
+    border-bottom : 1px solid #1f1d1a;
+}
+
+
+/* SCREENSHOT BUTTONS */
+.zoom{
+    display : block;
+    width : 100%;
+    padding : 0px;
+    border : none;
+    background : none;
+    cursor : zoom-in;
+}
+
+.zoom:hover img{
+    border : 1px solid #4a2c6e;
+}
+
+
+/* LIGHTBOX */
+#lightbox{
+    display : none;
+    position : fixed;
+    top : 0px;
+    left : 0px;
+    z-index : 100;
+    width : 100vw;
+    height : 100vh;
+    justify-content : center;
+    align-items : center;
+    background : rgba(31, 29, 26, 0.85);
+}
+
+#lb_notification{
+    width : 90%;
+    max-width : 1000px;
+    padding : 24px;
+    box-sizing : border-box;
+    background-color : #f5f2ec;
+}
+
+#lb_close{
+    display : block;
+    margin : 0px 0px 16px auto;
+    padding : 12px 0px;
+    border : none;
+    background : none;
+    font-family : "Instrument Sans", sans-serif;
+    font-size : 13px;
+    letter-spacing : 0.12em;
+    color : #1f1d1a;
+    cursor : pointer;
+}
+
+#lb_content img{
+    max-height : 70vh;
+    object-fit : contain;
+    border : 1px solid #d8d2c7;
+}
+
+#lb_content p{
+    margin : 12px 0px 0px 0px;
+    font-size : 14px;
+    color : #5e5a53;
+}
+
+
+/* FOOTER */
+footer{
+    display : flex;
+    justify-content : space-between;
+    gap : 16px;
+    padding : 32px 0px 48px 0px;
+    border-top : 1px solid #d8d2c7;
+    font-size : 14px;
+    color : #5e5a53;
+}
+
+footer p{
+    margin : 0px;
+}
+
+
+/* TABLET */
+@media only screen and (max-width:1023px){
+    .intro{
+        padding : 96px 0px 72px 0px;
+    }
+
+    .intro h1{
+        font-size : 60px;
+    }
+
+    .row{
+        grid-template-columns : 1fr 2fr;
+        gap : 32px;
+    }
+
+    .cta{
+        flex-direction : column;
+        align-items : flex-start;
+    }
+
+    .project{
+        grid-template-columns : 40px 220px 1fr;
+        gap : 32px;
+    }
+
+    .project img{
+        height : 140px;
+    }
+}
+
+
+/* SMALL TABLET */
+@media only screen and (max-width:800px){
+    .project{
+        grid-template-columns : 40px 1fr;
+        gap : 24px;
+    }
+
+    .project img{
+        height : auto;
+    }
+
+    .project-text{
+        grid-column : 2/-1;
+    }
+}
+
+
+/* PHONE */
+@media only screen and (max-width:600px){
+    .container{
+        padding : 0px 20px;
+    }
+
+    header{
+        flex-direction : column;
+        align-items : flex-start;
+        gap : 16px;
+        padding : 24px 0px;
+    }
+
+    nav{
+        gap : 20px;
+    }
+
+    nav a{
+        padding : 12px 0px 4px 0px;
+    }
+
+    .intro{
+        padding : 64px 0px 48px 0px;
+    }
+
+    .intro h1{
+        font-size : 44px;
+    }
+
+    .row{
+        grid-template-columns : 1fr;
+        gap : 16px;
+        padding : 40px 0px;
+    }
+
+    .entry{
+        flex-direction : column;
+        gap : 4px;
+    }
+
+    .statement{
+        font-size : 32px;
+    }
+
+    .project{
+        grid-template-columns : 1fr;
+        gap : 16px;
+    }
+
+    .project-text{
+        grid-column : 1/-1;
+    }
+
+    #lb_notification{
+        width : 100%;
+        padding : 16px;
+    }
+
+    footer{
+        flex-direction : column;
+        gap : 8px;
+    }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia Ma - Coursework</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Lightbox Starts Here -->
+    <div id="lightbox">
+        <div id="lb_notification">
+            <button id="lb_close">CLOSE &times;</button>
+            <div id="lb_content">
+            </div>
+        </div>
+    </div>
+    <!-- Lightbox Ends Here -->
+    <div class="container">
+
+        <!-- Header Starts Here -->
+        <header>
+            <a href="index.html" class="logo">Julia Ma</a>
+            <nav>
+                <a href="index.html">ABOUT</a>
+                <a href="coursework.html" class="current">COURSEWORK</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+        </header>
+        <!-- Header Ends Here -->
+
+        <main>
+
+            <!-- Intro Starts Here -->
+            <section class="intro">
+                <p class="eyebrow">WEB DESIGN &amp; COMPUTER PRINCIPLES &middot; FALL 2026</p>
+                <h1>Coursework</h1>
+                <p>Six assignments in the order I made them. Each one added a new skill, from plain HTML to responsive layouts to jQuery.</p>
+            </section>
+            <!-- Intro Ends Here -->
+
+            <!-- Filters Start Here -->
+            <div class="filters">
+                <button id="allBTN" class="active">ALL</button>
+                <button id="htmlBTN">HTML &amp; CSS</button>
+                <button id="layoutBTN">DESIGN &amp; LAYOUT</button>
+                <button id="jsBTN">INTERACTIVE</button>
+            </div>
+            <!-- Filters End Here -->
+
+            <!-- Projects Start Here -->
+            <section class="projects">
+
+                <article class="project html">
+                    <p class="number">01</p>
+                    <button class="zoom" id="zoom1">
+                        <img src="images/hw1.jpg" alt="Screenshot of my first HTML page with a sea otter photo">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">HW1</p>
+                        <h2>My First Personal Site</h2>
+                        <p>A three-page site in plain HTML: headings, lists, links between pages and my first image.</p>
+                        <p class="skills">HTML structure &middot; Links &middot; Images</p>
+                        <a href="../hw1/index.html">VISIT SITE &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="project html">
+                    <p class="number">02</p>
+                    <button class="zoom" id="zoom2">
+                        <img src="images/css.jpg" alt="Screenshot of my personal site with a sidebar layout">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">CSS</p>
+                        <h2>Styled Personal Site</h2>
+                        <p>The same site restyled with external and internal CSS, a custom font, backgrounds and link states, then published to i6.</p>
+                        <p class="skills">External CSS &middot; @font-face &middot; Link states</p>
+                        <a href="../css/index.html">VISIT SITE &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="project layout">
+                    <p class="number">03</p>
+                    <button class="zoom" id="zoom3">
+                        <img src="images/figma.jpg" alt="My Figma design for the makeup website">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">UI/UX</p>
+                        <h2>Makeup Site in Figma</h2>
+                        <p>A wireframe and prototype for a makeup site, planned in Figma before any code was written.</p>
+                        <p class="skills">Wireframe &middot; Prototype &middot; Typography</p>
+                        <a href="images/figma.jpg">VIEW DESIGN &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="project layout">
+                    <p class="number">04</p>
+                    <button class="zoom" id="zoom4">
+                        <img src="images/interest.jpg" alt="Screenshot of my makeup website, Face the Day">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">RESPONSIVE</p>
+                        <h2>Makeup Interest Site</h2>
+                        <p>My Figma design built as a four-page site that rearranges itself for laptop, tablet and phone.</p>
+                        <p class="skills">CSS Grid &middot; Media queries</p>
+                        <a href="../interest/index.html">VISIT SITE &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="project layout">
+                    <p class="number">05</p>
+                    <button class="zoom" id="zoom5">
+                        <img src="images/cause.jpg" alt="Screenshot of my Small Shop website">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">BOOTSTRAP</p>
+                        <h2>Small Shop Cause Site</h2>
+                        <p>A three-page site asking people to shop at local businesses, built with Bootstrap's grid and components.</p>
+                        <p class="skills">Bootstrap grid &middot; Components</p>
+                        <a href="../cause/index.html">VISIT SITE &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="project interactive">
+                    <p class="number">06</p>
+                    <button class="zoom" id="zoom6">
+                        <img src="images/jquery.jpg" alt="Screenshot of Small Shop with jQuery buttons">
+                    </button>
+                    <div class="project-text">
+                        <p class="tag">JQUERY</p>
+                        <h2>Small Shop, Interactive</h2>
+                        <p>The cause site with buttons that change text, styles and visibility, plus a lightbox pop-up.</p>
+                        <p class="skills">jQuery events &middot; Effects &middot; Lightbox</p>
+                        <a href="../jquery/index.html">VISIT SITE &rarr;</a>
+                    </div>
+                </article>
+
+            </section>
+            <!-- Projects End Here -->
+
+        </main>
+
+        <!-- Footer Starts Here -->
+        <footer id="contact">
+            <p><a href="mailto:jm11319@nyu.edu">jm11319@nyu.edu</a></p>
+            <p>Designed and built in HTML, CSS &amp; jQuery &middot; Web Design, NYU, Fall 2026</p>
+        </footer>
+        <!-- Footer Ends Here -->
+
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
