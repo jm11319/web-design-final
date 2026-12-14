@@ -2,7 +2,7 @@
 
 A two-page personal portfolio introducing me as an Economics student at New York University. The **About** page covers my background, education and experience. The **Coursework** page presents six assignments from Web Design & Computer Principles (Fall 2026), from my first plain HTML page to an interactive jQuery site.
 
-**Live site:** https://i6.cims.nyu.edu/~jm11319/portfolio/
+**Live site:** https://i6.cims.nyu.edu/~jm11319/final/
 
 ---
 
